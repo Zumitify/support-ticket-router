@@ -1,0 +1,34 @@
+{
+  "articles": [
+    {
+      "article_id": "KB-204",
+      "title": "Duplicate charges and how refunds work",
+      "category_prefix": "billing",
+      "text": "If you were charged twice for the same subscription, we automatically refund the duplicate charge. Refunds are issued to the original payment method and typically take 5 to 10 business days to appear."
+    },
+    {
+      "article_id": "KB-211",
+      "title": "Requesting a refund",
+      "category_prefix": "billing",
+      "text": "You can request a refund within 30 days of a charge. Enterprise customers can request refunds at any time by contacting support. Once approved, a refund is processed within 3 business days."
+    },
+    {
+      "article_id": "KB-330",
+      "title": "Resetting your password",
+      "category_prefix": "technical",
+      "text": "If you cannot log in, use the Forgot Password link on the sign-in page. A reset email is sent within a few minutes. Check your spam folder if it does not arrive."
+    },
+    {
+      "article_id": "KB-345",
+      "title": "Service outages and status page",
+      "category_prefix": "technical",
+      "text": "If the application is down or unreachable, check our status page for known incidents. We post updates there during outages and a notice when service is restored."
+    },
+    {
+      "article_id": "KB-512",
+      "title": "Cancelling your subscription",
+      "category_prefix": "billing > cancellation",
+      "text": "You can cancel your subscription from Account Settings. Cancellation takes effect at the end of the current billing period and you retain access until then."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "id": "R-14",
+      "when": { "category_prefix": "billing > refund", "plan_tier": "enterprise" },
+      "route": { "queue": "billing_tier2", "sla_hours": 4 }
+    },
+    {
+      "id": "R-22",
+      "when": { "priority": "urgent" },
+      "route": { "queue": "escalations", "sla_hours": 1 }
+    },
+    {
+      "id": "R-15",
+      "when": { "category_prefix": "billing" },
+      "route": { "queue": "billing_tier1", "sla_hours": 8 }
+    },
+    {
+      "id": "R-30",
+      "when": { "category_prefix": "technical" },
+      "route": { "queue": "technical_tier1", "sla_hours": 8 }
+    },
+    {
+      "id": "R-99",
+      "when": {},
+      "route": { "queue": "general", "sla_hours": 24 }
+    }
+  ]
+}

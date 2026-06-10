@@ -1,0 +1,9 @@
+{
+  "sensitive_prefixes": [
+    "billing > cancellation",
+    "legal",
+    "complaint",
+    "data_request"
+  ],
+  "category_confidence_threshold": 0.55
+}
